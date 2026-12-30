@@ -1,0 +1,322 @@
+[
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "GPR",
+    "feature_mode": "physics",
+    "expects_raw": true,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/outlet_temperature__gpr.joblib",
+    "sha256": "aa68f32bee01deb317af0b8a6d3ca0349f5cfbe366b817158cf9ac48c4d5e170"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "FFNN",
+    "feature_mode": "raw",
+    "expects_raw": true,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n50/outlet_temperature__ffnn.joblib",
+    "sha256": "5d1780bb1fc3294fed6fd82f3407e7f62def8d4d22210639f5b21581544a97f6"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "XGBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n50/outlet_temperature__xgboost.joblib",
+    "sha256": "e6aec3eee58a12ec3b9ad412dabc5c952252be37d4074f822a527b9b25e1b541"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "Random Forest",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n50/outlet_temperature__random_forest.joblib",
+    "sha256": "92a11c63c1df240646b5ce72a9d1c4a8e26eeb0dd9a18d0b70b6b33a1ccc7159"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "CatBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/outlet_temperature__catboost.joblib",
+    "sha256": "97a7ea7c78dfba858303f275b0c2bde4856b12cc14602e6d69ae1b360a94eb46"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "SVR",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/outlet_temperature__svr.joblib",
+    "sha256": "75c9431107bc610998fcd4a9ac66af622f4bc3f32faff4b5e34831306a0f97b3"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "KNN",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/outlet_temperature__knn.joblib",
+    "sha256": "24b680a37d06c714ee5db78a9f17fee339b9b3141918e2daab25cdb2d1aac60a"
+  },
+  {
+    "n_train": 50,
+    "target": "Outlet Temperature",
+    "model": "Kernel Ridge",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/outlet_temperature__kernel_ridge.joblib",
+    "sha256": "d874e09f05b85fae930b939431ebd6271b807a74443f28be2caf4f1950ea0464"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "GPR",
+    "feature_mode": "physics",
+    "expects_raw": true,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/thermal_efficiency__gpr.joblib",
+    "sha256": "de6fbc7f96ab7c1f7b767e19713cb2ef0109638e3f0862fd25a749d8c14c38b6"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "FFNN",
+    "feature_mode": "raw",
+    "expects_raw": true,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n50/thermal_efficiency__ffnn.joblib",
+    "sha256": "a3aaefe817021b402d048bb2107e928865297f5dc08dba246d646463378bb100"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "XGBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n50/thermal_efficiency__xgboost.joblib",
+    "sha256": "45235da0a6e958c720a66afd3612c7eadc5a5867753533c33ff744c79853235a"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "Random Forest",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n50/thermal_efficiency__random_forest.joblib",
+    "sha256": "70751378a0a4c139054ca50e23ac179c846cdad468ece91b7ade570d25908be8"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "CatBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/thermal_efficiency__catboost.joblib",
+    "sha256": "314f7be7aa7cd259c318b4c6a8d5f6600787af1465850f468502a2b6c4d60706"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "SVR",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/thermal_efficiency__svr.joblib",
+    "sha256": "9fcec92cce134d8e7ca5e231386456d1f0974538e9a785c3a5e3cf52e94cf67d"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "KNN",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/thermal_efficiency__knn.joblib",
+    "sha256": "187c9ff5fd332a7e07925d4a12afc75f3a5c8fa0e78759709f1d3e31005a1104"
+  },
+  {
+    "n_train": 50,
+    "target": "Thermal Efficiency",
+    "model": "Kernel Ridge",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n50/thermal_efficiency__kernel_ridge.joblib",
+    "sha256": "db11b5ae9e7151b6c242cf8a51b1754e281c6214aa911f1d302619b8853d6095"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "GPR",
+    "feature_mode": "physics",
+    "expects_raw": true,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/outlet_temperature__gpr.joblib",
+    "sha256": "7e6bd1fe44b51859e513f1a517920fc943fd8f34baaa5a25317ea556ebea8fd8"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "FFNN",
+    "feature_mode": "raw",
+    "expects_raw": true,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n55/outlet_temperature__ffnn.joblib",
+    "sha256": "7d3b207d9fa5e73210b40b1082fc5200d6fbd4d252101e005a9cde86a7e93a11"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "XGBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n55/outlet_temperature__xgboost.joblib",
+    "sha256": "62e76e69a648275059cdd11ccb29303cefc0347b36b66942224c5eedfb16f68e"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "Random Forest",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n55/outlet_temperature__random_forest.joblib",
+    "sha256": "49de0a6c383d3979fd498e53954ad2e20c94c83e36cff11fe27e4669652f904f"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "CatBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/outlet_temperature__catboost.joblib",
+    "sha256": "240ab17aaa590815c2acc6e499333dfb98cd63d258b9e92851cd9dec5d06506d"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "SVR",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/outlet_temperature__svr.joblib",
+    "sha256": "e3c4cf0408966478120d84163b73c8c61b2c9700868fc1cc805cfa1a92edbbdb"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "KNN",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/outlet_temperature__knn.joblib",
+    "sha256": "cfeedbaa8c59a15b4cb0770a00649f17c944c89e4f69d7887442f4843e946d3a"
+  },
+  {
+    "n_train": 55,
+    "target": "Outlet Temperature",
+    "model": "Kernel Ridge",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/outlet_temperature__kernel_ridge.joblib",
+    "sha256": "5f45dae1ba1ed07376d3a5d6f65a8204877065d396bb301e14d26e1707685cb9"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "GPR",
+    "feature_mode": "physics",
+    "expects_raw": true,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/thermal_efficiency__gpr.joblib",
+    "sha256": "2268ca2d89d8ad505575867d3e47a167ea5bbabd067962f2631f3790b0937b6f"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "FFNN",
+    "feature_mode": "raw",
+    "expects_raw": true,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n55/thermal_efficiency__ffnn.joblib",
+    "sha256": "83ae01ca517048648b739dce0196ec1cf353d371d78e43bd3be43810bf661159"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "XGBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n55/thermal_efficiency__xgboost.joblib",
+    "sha256": "21c522402f9a4ed150cccea93ebccf7414268e20b96af997275b613654525006"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "Random Forest",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "Refitted on frozen AL dataset (original baseline spec)",
+    "model_file": "active_learning/models/n55/thermal_efficiency__random_forest.joblib",
+    "sha256": "01f04dc2164ed9c94e30cb5b851455b803a05baf0409aebb4d723495d3e1b443"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "CatBoost",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/thermal_efficiency__catboost.joblib",
+    "sha256": "ef24737b2c7ad22a323489d3d3e37d7186197f2b936dda11f7d214c373874172"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "SVR",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/thermal_efficiency__svr.joblib",
+    "sha256": "a7b4cce7a1138f70949625fb7ea5c21df56e07366a9c8f0851e7ba706ff09ab7"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "KNN",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/thermal_efficiency__knn.joblib",
+    "sha256": "99b4f33ecc1aa8687df807e4683e3a539d4f7b1f0e645f99a3ffafbdbc23d854"
+  },
+  {
+    "n_train": 55,
+    "target": "Thermal Efficiency",
+    "model": "Kernel Ridge",
+    "feature_mode": "physics",
+    "expects_raw": false,
+    "source": "AL 30k DW_IVR_Both_Dens run",
+    "model_file": "active_learning/models/n55/thermal_efficiency__kernel_ridge.joblib",
+    "sha256": "2f7a85ad2d2c318d9f5c96e7d7f98c5561124dc499c65e1a79d64a6ff4be1029"
+  }
+]
