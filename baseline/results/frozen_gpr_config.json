@@ -1,0 +1,12 @@
+{
+  "Outlet Temperature": [
+    "physics",
+    "rbf_ard_linear",
+    0.001
+  ],
+  "Thermal Efficiency": [
+    "physics",
+    "matern_ard",
+    0.001
+  ]
+}

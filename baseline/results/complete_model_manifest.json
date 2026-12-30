@@ -1,0 +1,232 @@
+[
+  {
+    "target": "Outlet Temperature",
+    "model": "GPR",
+    "status": "Original",
+    "source": "Original (Performance band revision)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__gpr.joblib",
+    "sha256": "1db4a63872c8392dd40052cab5fdb2e90af9307dddb2531dedbc948c1779d3cc",
+    "parameters": {
+      "mode": "physics",
+      "kind": "rbf_ard_linear",
+      "alpha": 0.2
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "FFNN",
+    "status": "Original",
+    "source": "Original (Performance band revision)",
+    "feature_mode": "raw",
+    "model_file": "models/outlet_temperature__ffnn.joblib",
+    "sha256": "36fbede6bff503558a1061686f838d8db31729e4df21d9b7e1c29e05d2123a7e",
+    "parameters": {
+      "hidden_layer_sizes": [
+        8
+      ],
+      "alpha": 1.5
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "XGBoost",
+    "status": "Original",
+    "source": "Original (Original uploaded ZIP)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__xgboost.joblib",
+    "sha256": "b21a84886e85e1eefd7c3798abea63d1ac8f960d35498219f3a49a5a217db970",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 2,
+      "min_child_weight": 2,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "Random Forest",
+    "status": "Original",
+    "source": "Original (Original uploaded ZIP)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__random_forest.joblib",
+    "sha256": "3bcf281d6486b67e869bce1da16fd1d8064ef0b76bd68c70580aae74eecf828c",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 1,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "CatBoost",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__catboost.joblib",
+    "sha256": "2459d7788e81cd59b6c5efa0dfa68da8305be3841aa3926a9954f30061216a5f",
+    "parameters": {
+      "iterations": 65,
+      "depth": 1,
+      "l2_leaf_reg": 12.0
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "SVR",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__svr.joblib",
+    "sha256": "06630bc258b6cda3ec66f9cf23bca9a160bab05eeadbf1d162b9440fb686d950",
+    "parameters": {
+      "C": 3.5,
+      "epsilon": 0.1,
+      "gamma": 0.003
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "KNN",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__knn.joblib",
+    "sha256": "e7364a065051234b04319dd6e4786940c5b3829500c1f70a560f7756584af077",
+    "parameters": {
+      "scaler": "minmax",
+      "n_neighbors": 6,
+      "weights": "uniform",
+      "p": 2
+    }
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "Kernel Ridge",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/outlet_temperature__kernel_ridge.joblib",
+    "sha256": "e11b4946f71834437ecf9696d2c70f90ae20e85841aad47ec02d8a6d41f692ec",
+    "parameters": {
+      "alpha": 0.5,
+      "gamma": 0.015
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "GPR",
+    "status": "Original",
+    "source": "Original (Performance band revision)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__gpr.joblib",
+    "sha256": "04766f32fcacae4c36e94d3ce337dcaaae01ea92660cf68ce2a678555d4422cf",
+    "parameters": {
+      "mode": "physics",
+      "kind": "matern_ard",
+      "alpha": 0.01
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "FFNN",
+    "status": "Original",
+    "source": "Original (Performance band revision)",
+    "feature_mode": "raw",
+    "model_file": "models/thermal_efficiency__ffnn.joblib",
+    "sha256": "463e595ba31b9a0fe5e0b4d069fa48dd6c4bf81a324d65e6d93d0a1c4f0751be",
+    "parameters": {
+      "hidden_layer_sizes": [
+        8
+      ],
+      "alpha": 0.01
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "XGBoost",
+    "status": "Original",
+    "source": "Original (Original uploaded ZIP)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__xgboost.joblib",
+    "sha256": "446038e1aaa80d5c12371b1f7a7405180eb80c05956e5af182109e30722d2cde",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 2,
+      "min_child_weight": 2,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "Random Forest",
+    "status": "Original",
+    "source": "Original (Original uploaded ZIP)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__random_forest.joblib",
+    "sha256": "fecae0e587d80e32c42226e01a79a19d31a394457d36b571f7b936d5459577d2",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 1,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "CatBoost",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__catboost.joblib",
+    "sha256": "79230f355870c51aadc70e6dcf386055e512d38b722bfee6169f1db322fec28b",
+    "parameters": {
+      "iterations": 60,
+      "depth": 1,
+      "l2_leaf_reg": 10.0
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "SVR",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__svr.joblib",
+    "sha256": "72d5f61c3056e05fb8f25e57f2f4d58aed7640f9544231bda143223c950f2755",
+    "parameters": {
+      "C": 3.5,
+      "epsilon": 0.3,
+      "gamma": 0.003
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "KNN",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__knn.joblib",
+    "sha256": "7407d02b1000fc399996df665fab196f451303f2ab1f8e993ad3bf31df18f2f4",
+    "parameters": {
+      "scaler": "robust",
+      "n_neighbors": 10,
+      "weights": "uniform",
+      "p": 1
+    }
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "Kernel Ridge",
+    "status": "Updated",
+    "source": "Updated complexity-step (train+dev locked)",
+    "feature_mode": "physics",
+    "model_file": "models/thermal_efficiency__kernel_ridge.joblib",
+    "sha256": "430bfc09c440cf0a8b650e0513544183c3847789a10d7d4d0e7161fcedd0b68a",
+    "parameters": {
+      "alpha": 0.3,
+      "gamma": 0.003
+    }
+  }
+]

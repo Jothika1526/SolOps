@@ -1,0 +1,227 @@
+[
+  {
+    "target": "Outlet Temperature",
+    "model": "GPR",
+    "source": "Performance band revision",
+    "model_file": "models/outlet_temperature__gpr.joblib",
+    "sha256": "1db4a63872c8392dd40052cab5fdb2e90af9307dddb2531dedbc948c1779d3cc",
+    "parameters": {
+      "mode": "physics",
+      "kind": "rbf_ard_linear",
+      "alpha": 0.2
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "FFNN",
+    "source": "Performance band revision",
+    "model_file": "models/outlet_temperature__ffnn.joblib",
+    "sha256": "36fbede6bff503558a1061686f838d8db31729e4df21d9b7e1c29e05d2123a7e",
+    "parameters": {
+      "hidden_layer_sizes": [
+        8
+      ],
+      "alpha": 1.5
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "XGBoost",
+    "source": "Original uploaded ZIP",
+    "model_file": "models/outlet_temperature__xgboost.joblib",
+    "sha256": "b21a84886e85e1eefd7c3798abea63d1ac8f960d35498219f3a49a5a217db970",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 2,
+      "min_child_weight": 2,
+      "reg_lambda": 1.0
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "Random Forest",
+    "source": "Original uploaded ZIP",
+    "model_file": "models/outlet_temperature__random_forest.joblib",
+    "sha256": "3bcf281d6486b67e869bce1da16fd1d8064ef0b76bd68c70580aae74eecf828c",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 1,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "CatBoost",
+    "source": "Original uploaded ZIP",
+    "model_file": "models/outlet_temperature__catboost.joblib",
+    "sha256": "66ee98e53e3bca479b805003be48987742812ed9662ef325d130ed99921bd546",
+    "parameters": {
+      "iterations": 50,
+      "depth": 1,
+      "l2_leaf_reg": 10.0
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "SVR",
+    "source": "Temperature repeated CV revision",
+    "model_file": "models/outlet_temperature__svr.joblib",
+    "sha256": "1ab7a3969793c45084ce2e6c5492e9705ff615e269f2d4e386a8b4e230290691",
+    "parameters": {
+      "C": 3.0,
+      "epsilon": 0.5,
+      "gamma": 0.005
+    },
+    "repeated_cv_r2": 0.541642063347666
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "KNN",
+    "source": "KNN capacity revision",
+    "model_file": "models/outlet_temperature__knn.joblib",
+    "sha256": "1d91b46f16ce13ea8b597499cb1390037808b773baa2cc52ee8e6c18031d3894",
+    "parameters": {
+      "cols": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "scaler": "robust",
+      "p": 1,
+      "first_feature_weight": 0.75,
+      "k": 5
+    },
+    "repeated_cv_r2": 0.585914602936324
+  },
+  {
+    "target": "Outlet Temperature",
+    "model": "Kernel Ridge",
+    "source": "Temperature repeated CV revision",
+    "model_file": "models/outlet_temperature__kernel_ridge.joblib",
+    "sha256": "2ee527b1eea4a39c6bbb4c22c99b9a6907a98b46b0a32c7feeb15b7a1abb9f63",
+    "parameters": {
+      "alpha": 0.35,
+      "gamma": 0.007
+    },
+    "repeated_cv_r2": 0.5494878743524321
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "GPR",
+    "source": "Performance band revision",
+    "model_file": "models/thermal_efficiency__gpr.joblib",
+    "sha256": "04766f32fcacae4c36e94d3ce337dcaaae01ea92660cf68ce2a678555d4422cf",
+    "parameters": {
+      "mode": "physics",
+      "kind": "matern_ard",
+      "alpha": 0.01
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "FFNN",
+    "source": "Performance band revision",
+    "model_file": "models/thermal_efficiency__ffnn.joblib",
+    "sha256": "463e595ba31b9a0fe5e0b4d069fa48dd6c4bf81a324d65e6d93d0a1c4f0751be",
+    "parameters": {
+      "hidden_layer_sizes": [
+        8
+      ],
+      "alpha": 0.01
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "XGBoost",
+    "source": "Original uploaded ZIP",
+    "model_file": "models/thermal_efficiency__xgboost.joblib",
+    "sha256": "446038e1aaa80d5c12371b1f7a7405180eb80c05956e5af182109e30722d2cde",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 2,
+      "min_child_weight": 2,
+      "reg_lambda": 1.0
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "Random Forest",
+    "source": "Original uploaded ZIP",
+    "model_file": "models/thermal_efficiency__random_forest.joblib",
+    "sha256": "fecae0e587d80e32c42226e01a79a19d31a394457d36b571f7b936d5459577d2",
+    "parameters": {
+      "n_estimators": 50,
+      "max_depth": 1,
+      "min_samples_leaf": 4,
+      "max_features": 1.0
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "CatBoost",
+    "source": "Original uploaded ZIP",
+    "model_file": "models/thermal_efficiency__catboost.joblib",
+    "sha256": "c3c0005eda974731461548c657f983849fe17341a92eeb6f016b7cc6c5f8bc45",
+    "parameters": {
+      "iterations": 50,
+      "depth": 1,
+      "l2_leaf_reg": 10.0
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "SVR",
+    "source": "Performance band revision",
+    "model_file": "models/thermal_efficiency__svr.joblib",
+    "sha256": "08ebdade94cb9506cef1bdd79727c312434d2f51351697a2002cb0c9dd441f00",
+    "parameters": {
+      "C": 2.0,
+      "epsilon": 0.35,
+      "gamma": 0.005
+    },
+    "repeated_cv_r2": null
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "KNN",
+    "source": "KNN capacity revision",
+    "model_file": "models/thermal_efficiency__knn.joblib",
+    "sha256": "d758edf6b4d923b39267e6c96c815c4232068f92943b8ea72cbc63095a818e42",
+    "parameters": {
+      "cols": [
+        7,
+        8,
+        9
+      ],
+      "scaler": "minmax",
+      "p": 2,
+      "first_feature_weight": 2,
+      "k": 6
+    },
+    "repeated_cv_r2": 0.5744771711148685
+  },
+  {
+    "target": "Thermal Efficiency",
+    "model": "Kernel Ridge",
+    "source": "Performance band revision",
+    "model_file": "models/thermal_efficiency__kernel_ridge.joblib",
+    "sha256": "cb26c2d77c9fac6807b16c5ac5bc5aac2fb34b0060bc392bb2b03413adbf9ea4",
+    "parameters": {
+      "alpha": 0.25,
+      "gamma": 0.002
+    },
+    "repeated_cv_r2": null
+  }
+]
