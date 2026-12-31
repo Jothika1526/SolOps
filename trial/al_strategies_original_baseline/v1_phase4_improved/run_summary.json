@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "arms": [
+    "IVR",
+    "Adaptive_IVR",
+    "QBC_KNN",
+    "DW_IVR_KNN",
+    "DW_IVR_Both",
+    "iGS_GPR",
+    "Random"
+  ],
+  "max_additions": 30,
+  "checkpoints": [
+    50,
+    55
+  ],
+  "total_acquisition_events": 210,
+  "unique_new_fdm_calls": 151,
+  "same_run_cache_reuses": 59,
+  "new_test_fdm_calls": 0,
+  "ivr_n50_matches_original": true,
+  "locks": {
+    "50": {
+      "winner_knn_dev_mean_nrmse": "DW_IVR_Both",
+      "winner_knn_dev_endpoint_nrmse": "DW_IVR_Both",
+      "winner_knn_krr_dev_mean_nrmse": "DW_IVR_Both",
+      "winner_knn_krr_dev_endpoint_nrmse": "DW_IVR_Both",
+      "test_labels_used_for_selection": false
+    },
+    "55": {
+      "winner_knn_dev_mean_nrmse": "DW_IVR_Both",
+      "winner_knn_dev_endpoint_nrmse": "DW_IVR_Both",
+      "winner_knn_krr_dev_mean_nrmse": "DW_IVR_Both",
+      "winner_knn_krr_dev_endpoint_nrmse": "DW_IVR_Both",
+      "test_labels_used_for_selection": false
+    }
+  },
+  "runtime_seconds": 295.8197367999819
+}

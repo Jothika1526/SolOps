@@ -1,0 +1,16 @@
+{
+  "50": {
+    "winner_knn_dev_mean_nrmse": "DW_IVR_Both",
+    "winner_knn_dev_endpoint_nrmse": "DW_IVR_Both",
+    "winner_knn_krr_dev_mean_nrmse": "DW_IVR_Both",
+    "winner_knn_krr_dev_endpoint_nrmse": "DW_IVR_Both",
+    "test_labels_used_for_selection": false
+  },
+  "55": {
+    "winner_knn_dev_mean_nrmse": "DW_IVR_Both",
+    "winner_knn_dev_endpoint_nrmse": "DW_IVR_Both",
+    "winner_knn_krr_dev_mean_nrmse": "DW_IVR_Both",
+    "winner_knn_krr_dev_endpoint_nrmse": "DW_IVR_Both",
+    "test_labels_used_for_selection": false
+  }
+}

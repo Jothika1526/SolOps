@@ -1,0 +1,10 @@
+{
+  "50": {
+    "winner": "DW_IVR_Both_Sqrt",
+    "test_labels_used_for_selection": false
+  },
+  "55": {
+    "winner": "DW_IVR_Both_Sqrt",
+    "test_labels_used_for_selection": false
+  }
+}
