@@ -4,7 +4,7 @@
 
 This repository provides a complete, reproducible end-to-end pipeline from physics simulation and baseline surrogate training (`n = 25`) through Active Learning (`DW_IVR_Both_Dens`, `n = 25 → 50 → 55`) and independent evaluation across 8 machine learning models and 2 thermal outputs.
 
-> **Note:** Numerical evaluation metrics and comparison tables are stored directly in `baseline/results/baseline_metrics.csv` and `active_learning/results/al_test20_comparison.csv` rather than embedded in this README.
+> **Primary evaluation set:** All headline metrics below are evaluated on the untouched 20-sample independent holdout set (`data/FYP_Independent_Test_20.csv`), sourced directly from `baseline/results/baseline_metrics.csv` and `active_learning/results/al_test20_comparison.csv`.
 
 ---
 
@@ -126,6 +126,70 @@ At `n = 55`, the final model set combines the locked baseline configurations wit
 All saved models are verified for both **file integrity** (SHA-256 checksums) and **predictive reproducibility** on `data/FYP_Independent_Test_20.csv`:
 - `baseline/verify_baseline.py` — validates all 16 baseline models (`n = 25`) against `baseline/results/model_manifest.json` and `baseline/results/baseline_metrics.csv`.
 - `active_learning/verify_al.py` — validates all 32 Active Learning models (`n = 50` and `n = 55`) against `active_learning/results/al_model_manifest.json` and `active_learning/results/al_test20_comparison.csv`.
+
+---
+
+## Results (`data/FYP_Independent_Test_20.csv`)
+
+### 1. Final Baseline Models (`n = 25`)
+
+#### Outlet Temperature
+
+| Model | Feature Mode | Train R² | Dev R² | CV R² | Test20 R² | Test20 RMSE |
+|---|---|---:|---:|---:|---:|---:|
+| **GPR** | `raw` | 0.9308 | 0.9037 | 0.8455 | **0.9079** | 0.4483 |
+| **FFNN** | `raw` | 0.8707 | 0.8272 | 0.7493 | 0.8387 | 0.5932 |
+| **XGBoost** | `physics` | 0.9054 | 0.8188 | 0.8462 | 0.8373 | 0.5958 |
+| **Random Forest** | `physics` | 0.8588 | 0.7803 | 0.8134 | 0.8121 | 0.6403 |
+| **CatBoost** | `physics` | 0.8391 | 0.7551 | 0.7159 | 0.7786 | 0.6950 |
+| **Kernel Ridge** | `physics` | 0.8046 | 0.7258 | 0.6249 | 0.7410 | 0.7518 |
+| **SVR** | `physics` | 0.7081 | 0.6709 | 0.4734 | 0.6971 | 0.8130 |
+| **KNN** | `physics` | 0.7011 | 0.6991 | 0.4802 | 0.6588 | 0.8629 |
+
+#### Thermal Efficiency
+
+| Model | Feature Mode | Train R² | Dev R² | CV R² | Test20 R² | Test20 RMSE |
+|---|---|---:|---:|---:|---:|---:|
+| **GPR** | `physics` | 0.9599 | 0.9210 | 0.8838 | **0.9378** | 0.6311 |
+| **FFNN** | `raw` | 0.8667 | 0.8530 | 0.6796 | 0.8744 | 0.8973 |
+| **XGBoost** | `physics` | 0.9520 | 0.9182 | 0.7290 | 0.8382 | 1.0183 |
+| **Random Forest** | `physics` | 0.7597 | 0.8280 | 0.6025 | 0.7609 | 1.2379 |
+| **SVR** | `physics` | 0.7541 | 0.7046 | 0.6477 | 0.7400 | 1.2907 |
+| **Kernel Ridge** | `physics` | 0.7239 | 0.6787 | 0.5410 | 0.7011 | 1.3840 |
+| **CatBoost** | `physics` | 0.7200 | 0.7057 | 0.4437 | 0.6427 | 1.5132 |
+| **KNN** | `physics` | 0.6661 | 0.6553 | 0.4605 | 0.5230 | 1.7483 |
+
+---
+
+### 2. Before AL (`n = 25`) vs After AL (`DW_IVR_Both_Dens`, `n = 50` & `n = 55`)
+
+#### Outlet Temperature
+
+| Model | Before AL (`n=25`) R² | After AL (`n=50`) R² | **After AL (`n=55`) R²** | Gain (`25 → 55`) | RMSE (`n=55`) | MAE (`n=55`) |
+|---|---:|---:|---:|---:|---:|---:|
+| **GPR** | 0.9079 | 0.9723 | **0.9757** | +0.0678 | 0.2304 | 0.1797 |
+| **FFNN** | 0.8387 | 0.9596 | **0.9644** | +0.1257 | 0.2787 | 0.2169 |
+| **XGBoost** | 0.8373 | 0.9192 | **0.9402** | +0.1029 | 0.3612 | 0.3052 |
+| **Random Forest** | 0.8121 | 0.7207 | **0.9187** | +0.1066 | 0.4211 | 0.3365 |
+| **CatBoost** | 0.7786 | 0.9400 | **0.9417** | +0.1630 | 0.3568 | 0.2663 |
+| **SVR** | 0.6971 | 0.9642 | **0.9219** | +0.2248 | 0.4129 | 0.3464 |
+| **KNN** | 0.6588 | 0.8407 | **0.8670** | +0.2082 | 0.5388 | 0.4367 |
+| **Kernel Ridge** | 0.7410 | 0.9267 | **0.9392** | +0.1982 | 0.3642 | 0.3072 |
+
+#### Thermal Efficiency
+
+| Model | Before AL (`n=25`) R² | After AL (`n=50`) R² | **After AL (`n=55`) R²** | Gain (`25 → 55`) | RMSE (`n=55`) | MAE (`n=55`) |
+|---|---:|---:|---:|---:|---:|---:|
+| **GPR** | 0.9378 | 0.9799 | **0.9799** | +0.0421 | 0.3586 | 0.2837 |
+| **FFNN** | 0.8744 | 0.9604 | **0.9623** | +0.0880 | 0.4912 | 0.4131 |
+| **XGBoost** | 0.8382 | 0.8973 | **0.9299** | +0.0917 | 0.6703 | 0.5423 |
+| **Random Forest** | 0.7609 | 0.7238 | **0.9165** | +0.1556 | 0.7315 | 0.5323 |
+| **CatBoost** | 0.6427 | 0.8156 | **0.8608** | +0.2181 | 0.9445 | 0.8132 |
+| **SVR** | 0.7400 | 0.8776 | **0.9088** | +0.1688 | 0.7644 | 0.6274 |
+| **KNN** | 0.5230 | 0.8016 | **0.8324** | +0.3094 | 1.0363 | 0.8375 |
+| **Kernel Ridge** | 0.7011 | 0.8868 | **0.8940** | +0.1929 | 0.8241 | 0.7192 |
+
+*(Note: At `n = 55`, configurations for selected models were updated via `train (55) + dev (15)` in `reproduce_final.py`, while `n = 50` reflects the frozen baseline configurations during the sequential AL run.)*
 
 ---
 
