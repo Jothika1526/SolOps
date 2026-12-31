@@ -221,3 +221,5 @@ python active_learning/run_al_dw_ivr_both_dens.py
 - **Active Learning sample selection log:** `active_learning/results/acquisition_ledger.csv`
 - **Iteration-by-iteration learning curve (dev reserve):** `active_learning/results/dev_learning_metrics.csv`
 - **Checksums & provenance manifests:** `baseline/results/model_manifest.json` and `active_learning/results/al_model_manifest.json`
+
+For earlier exploratory Active Learning strategies and pool-size trials (`10k`–`100k`), see [trial/README.md](trial/README.md).
