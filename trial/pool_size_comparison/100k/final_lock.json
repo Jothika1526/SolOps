@@ -1,0 +1,17 @@
+{
+  "pool_file": "FYP_LHS_Candidate_100000.csv",
+  "pool_sha256": "353acfd0d170f145d3d248dcdb6ba2967561dd3868cab1ac5b957e1dc68976ae",
+  "pool_size": 100000,
+  "new_fdm_calls": 58,
+  "same_run_cache_hits": 2,
+  "locks": {
+    "50": {
+      "winner_dev_knn_nrmse": "DW_IVR_Both_Dens",
+      "test_labels_used": false
+    },
+    "55": {
+      "winner_dev_knn_nrmse": "DW_IVR_Both_Dens",
+      "test_labels_used": false
+    }
+  }
+}
