@@ -1,9 +1,0 @@
-target,model,old_dev_r2,new_dev_r2,delta_dev_r2,new_train_r2,new_cv_r2,old_test20_r2,new_test20_r2,delta_test20_r2,new_test20_rmse,new_test20_mae,params
-Outlet Temperature,CatBoost,0.7032,0.7551,0.0519,0.8391,0.7159,0.7255,0.7786,0.0531,0.695,0.527,"{""iterations"": 65, ""depth"": 1, ""l2_leaf_reg"": 12.0}"
-Outlet Temperature,SVR,0.6244,0.6709,0.0466,0.7081,0.4734,0.6499,0.6971,0.0472,0.813,0.6943,"{""C"": 3.5, ""epsilon"": 0.1, ""gamma"": 0.003}"
-Outlet Temperature,KNN,0.6514,0.6991,0.0477,0.7011,0.4802,0.6791,0.6588,-0.0203,0.8629,0.6933,"{""scaler"": ""minmax"", ""n_neighbors"": 6, ""weights"": ""uniform"", ""p"": 2}"
-Outlet Temperature,Kernel Ridge,0.6757,0.7258,0.0501,0.8046,0.6249,0.6958,0.741,0.0451,0.7518,0.6431,"{""alpha"": 0.5, ""gamma"": 0.015}"
-Thermal Efficiency,CatBoost,0.6491,0.7057,0.0566,0.72,0.4437,0.5874,0.6427,0.0552,1.5132,1.2866,"{""iterations"": 60, ""depth"": 1, ""l2_leaf_reg"": 10.0}"
-Thermal Efficiency,SVR,0.6546,0.7046,0.05,0.7541,0.6477,0.687,0.74,0.053,1.2907,1.0977,"{""C"": 3.5, ""epsilon"": 0.3, ""gamma"": 0.003}"
-Thermal Efficiency,KNN,0.6209,0.6067,-0.0142,0.6528,0.4151,0.3534,0.4794,0.126,1.8265,1.4967,"{""scaler"": ""robust"", ""n_neighbors"": 10, ""weights"": ""uniform"", ""p"": 1}"
-Thermal Efficiency,Kernel Ridge,0.63,0.6787,0.0487,0.7239,0.541,0.6528,0.7011,0.0483,1.384,1.1843,"{""alpha"": 0.3, ""gamma"": 0.003}"

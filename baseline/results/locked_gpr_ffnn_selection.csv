@@ -1,0 +1,5 @@
+target,model,feature_mode,target_dev_r2,train_r2,dev_r2,cv_r2,abs_gap,train_rmse,dev_rmse,cv_rmse,params
+Outlet Temperature,GPR,raw,0.9037,0.9308,0.9037,0.8455,0.027100000000000013,0.3716,0.4801,0.5555,"{""mode"": ""raw"", ""kind"": ""rbf"", ""length_scale"": 12.0, ""alpha"": 0.7}"
+Outlet Temperature,FFNN,raw,0.8272,0.8707,0.8272,0.7493,0.04349999999999998,0.5082,0.6431,0.7076,"{""mode"": ""raw"", ""activation"": ""tanh"", ""hidden_layer_sizes"": [3], ""alpha"": 7.0, ""max_iter"": 600}"
+Thermal Efficiency,GPR,physics,0.921,0.9599,0.921,0.8838,0.038899999999999935,0.534,0.7098,0.9095,"{""mode"": ""physics"", ""kind"": ""rbf"", ""length_scale"": 14.0, ""alpha"": 0.4}"
+Thermal Efficiency,FFNN,raw,0.853,0.8667,0.853,0.6796,0.013700000000000045,0.9738,0.9684,1.5099,"{""mode"": ""raw"", ""activation"": ""tanh"", ""hidden_layer_sizes"": [2], ""alpha"": 4.0, ""max_iter"": 600}"
